@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training outputs and experiment logs
+outputs/
+checkpoint-*/
+runs/
+wandb/
+logs/
+*.log
+
+# Model and adapter artifacts
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.gguf
+adapter_model*/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
